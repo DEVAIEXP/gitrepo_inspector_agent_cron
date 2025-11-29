@@ -1,0 +1,6 @@
+/src/gitrepo_inspector_cron.egg-info/
+.venv/
+venv/
+.cache.yaml
+.env
+__pycache__

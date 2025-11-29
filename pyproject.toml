@@ -1,0 +1,25 @@
+[project]
+name = "gitrepo-inspector-cron"
+version = "0.1.0"
+description = "Cron Job to trigger the AI Agent"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "blaxel[core,telemetry]>=0.2.23",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0"
+]
+
+[dependency-groups]
+dev = ["ruff>=0.8.2"]
+
+[tool.ruff]
+indent-width = 4
+
+[tool.ruff.format]
+indent-style = "space"
+quote-style = "double"
+skip-magic-trailing-comma = false
+
+[tool.ruff.lint]
+select = ["E", "F"]

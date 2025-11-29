@@ -1,0 +1,28 @@
+type = "job"
+name = "gitrepo-inspector-cron" # Opcional, mas bom para identificar
+
+[entrypoint]
+prod = "python -m src.main"
+dev = "python -m src.main"
+
+[env]
+AGENT_URL = "https://run.blaxel.ai/devaiexp/agents/agent"
+DEFAULT_REPO = "https://github.com/gradio-app/gradio"
+
+BLAXEL_API_KEY = "${secrets.BLAXEL_API_KEY}"
+
+[runtime]
+memory = 512
+timeout = 900
+maxRetries = 1
+
+[[triggers]]
+id = "cron-trigger-5min"
+type = "cron"
+
+[triggers.configuration]
+schedule = "*/5 * * * *"
+
+tasks = [
+  { provider = "gemini" }
+]
