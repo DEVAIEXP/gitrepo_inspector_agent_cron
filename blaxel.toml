@@ -1,5 +1,5 @@
 type = "job"
-name = "gitrepo-inspector-cron" # Opcional, mas bom para identificar
+name = "gitrepo-inspector-cron"
 
 [entrypoint]
 prod = "python -m src.main"

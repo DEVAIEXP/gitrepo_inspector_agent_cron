@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://huggingface.co/datasets/DEVAIEXP/assets/resolve/main/gitrepo_inspector_mcp_logo.PNG" alt="GitRepo Inspector Logo" width="300"/>
+  <img src="https://huggingface.co/datasets/DEVAIEXP/assets/resolve/main/gitrepo_inspector_logo.PNG" alt="GitRepo Inspector Logo" width="300"/>
 </p>
 
 # ⏰ GitRepo Inspector: Cron Trigger
